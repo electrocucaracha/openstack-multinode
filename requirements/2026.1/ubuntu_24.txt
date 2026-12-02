@@ -4,7 +4,7 @@ ansible-core==2.20.12
     # via kolla-ansible
 autopage==0.6.0
     # via cliff
-bcrypt==5.0.0
+bcrypt==5.1.0
     # via kolla-ansible
 certifi==2026.11.20
     # via requests
@@ -14,9 +14,9 @@ charset-normalizer==3.5.3
     # via requests
 cliff==4.17.0
     # via kolla-ansible
-cmd2==4.4.4
+cmd2==4.4.5
     # via cliff
-cryptography==50.0.2
+cryptography==51.0.0
     # via
     #   ansible-core
     #   kolla-ansible
