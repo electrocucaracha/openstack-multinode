@@ -16,9 +16,9 @@ charset-normalizer==3.5.3
     # via requests
 cliff==4.17.0
     # via kolla-ansible
-cmd2==4.4.4
+cmd2==4.4.5
     # via cliff
-cryptography==50.0.2
+cryptography==51.0.0
     # via
     #   ansible-core
     #   kolla-ansible
