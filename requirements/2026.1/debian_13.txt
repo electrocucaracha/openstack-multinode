@@ -16,13 +16,13 @@ cliff==4.17.0
     # via kolla-ansible
 cmd2==4.4.5
     # via cliff
-cryptography==51.0.0
+cryptography==51.0.1
     # via
     #   ansible-core
     #   kolla-ansible
 hvac==2.4.0
     # via kolla-ansible
-idna==3.20
+idna==3.21
     # via requests
 iso8601==2.1.0
     # via oslo-utils
