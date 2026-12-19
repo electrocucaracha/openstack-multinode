@@ -50,7 +50,7 @@ oslo-i18n==6.9.0
     # via
     #   oslo-config
     #   oslo-utils
-oslo-utils==10.3.0
+oslo-utils==10.4.0
     # via kolla-ansible
 packaging==26.4
     # via
