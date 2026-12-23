@@ -14,7 +14,7 @@ charset-normalizer==3.5.3
     # via requests
 cliff==4.17.0
     # via kolla-ansible
-cmd2==4.4.5
+cmd2==4.5.0
     # via cliff
 cryptography==51.0.1
     # via
@@ -69,7 +69,7 @@ psutil==7.2.2
     # via oslo-utils
 pycparser==3.12
     # via cffi
-pygments==2.21.0
+pygments==2.21.1
     # via rich
 pyparsing==3.3.4
     # via oslo-utils
