@@ -106,7 +106,7 @@ make lint
 ```
 
 Vagrant and provider availability are required to validate a topology
-end to end.
+end-to-end.
 Run the affected sample in a disposable environment, and verify that the
 inventory, interfaces, storage devices, and resulting Kolla deployment match
 your intended design.
