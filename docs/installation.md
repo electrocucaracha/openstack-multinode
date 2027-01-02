@@ -16,12 +16,12 @@ For topology-specific resource requirements and details, see the
 
 ## Choose a deployment method
 
-| Method | Use it when | Start here |
-| --- | --- | --- |
-| All-in-one Vagrant | You want a single VM for a small development or test cloud. | [All-in-one sample](sample-aio.html) |
-| No-HA Vagrant | You want a controller and compute nodes. | [No-HA sample](sample-noha.html) |
-| Distributed Vagrant | You want separate service VMs and a dedicated deployment host. | [Distributed sample](sample-distributed.html) |
-| Direct installer | You have a dedicated, supported Linux host and want to install on it. | [Install directly](#install-on-a-dedicated-linux-host) |
+| Method              | Use it when                                                           | Start here                                             |
+| ------------------- | --------------------------------------------------------------------- | ------------------------------------------------------ |
+| All-in-one Vagrant  | You want a single VM for a small development or test cloud.           | [All-in-one sample](sample-aio.html)                   |
+| No-HA Vagrant       | You want a controller and compute nodes.                              | [No-HA sample](sample-noha.html)                       |
+| Distributed Vagrant | You want separate service VMs and a dedicated deployment host.        | [Distributed sample](sample-distributed.html)          |
+| Direct installer    | You have a dedicated, supported Linux host and want to install on it. | [Install directly](#install-on-a-dedicated-linux-host) |
 
 ## Run a Vagrant sample
 
@@ -139,16 +139,16 @@ Set environment variables before starting the installer or Vagrant sample.
 The defaults below come from `defaults.env` and the installer; a sample can
 override them.
 
-| Variable | Default | Purpose |
-| --- | --- | --- |
-| `OPENSTACK_RELEASE` | `2025.1` | Selects the OpenStack release and matching Python requirements. |
-| `OS_KOLLA_DEPLOY_PROFILE` | `complete` | Selects the Kolla-Ansible deployment action profile. |
-| `OS_ENABLE_LOCAL_REGISTRY` | `false` | Builds or prepares images using a local registry when enabled. |
-| `OS_KOLLA_NETWORK_INTERFACE` | Detected from the default route | Selects the management interface. Set it explicitly if route detection is not appropriate. |
-| `OS_KOLLA_NEUTRON_EXTERNAL_INTERFACE` | Detected only for a matching route; otherwise required | Selects the dedicated Neutron external interface. |
-| `OS_KOLLA_RUN_INIT` | `true` | Controls the post-deployment example setup and project initialization scripts. |
-| `OS_INVENTORY_FILE` | `./samples/aio/hosts.ini` | Selects the Ansible inventory used by the deployment host. |
-| `OS_DEBUG` | `false` | Enables shell tracing and additional diagnostic output when set to `true`. |
+| Variable                              | Default                                                | Purpose                                                                                    |
+| ------------------------------------- | ------------------------------------------------------ | ------------------------------------------------------------------------------------------ |
+| `OPENSTACK_RELEASE`                   | `2025.1`                                               | Selects the OpenStack release and matching Python requirements.                            |
+| `OS_KOLLA_DEPLOY_PROFILE`             | `complete`                                             | Selects the Kolla-Ansible deployment action profile.                                       |
+| `OS_ENABLE_LOCAL_REGISTRY`            | `false`                                                | Builds or prepares images using a local registry when enabled.                             |
+| `OS_KOLLA_NETWORK_INTERFACE`          | Detected from the default route                        | Selects the management interface. Set it explicitly if route detection is not appropriate. |
+| `OS_KOLLA_NEUTRON_EXTERNAL_INTERFACE` | Detected only for a matching route; otherwise required | Selects the dedicated Neutron external interface.                                          |
+| `OS_KOLLA_RUN_INIT`                   | `true`                                                 | Controls the post-deployment example setup and project initialization scripts.             |
+| `OS_INVENTORY_FILE`                   | `./samples/aio/hosts.ini`                              | Selects the Ansible inventory used by the deployment host.                                 |
+| `OS_DEBUG`                            | `false`                                                | Enables shell tracing and additional diagnostic output when set to `true`.                 |
 
 The `OS_KOLLA_` variables are translated to matching lowercase settings in
 `/etc/kolla/globals.yml`.
